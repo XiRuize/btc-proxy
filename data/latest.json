@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-12-19T11:50:05Z",
+  "symbols": {
+    "BTCUSDT": {
+      "last_close": "47215.51",
+      "last_bar": "2026-12-19T11:45:00Z",
+      "source": "coinbase",
+      "mark_price": "47222.64856757786",
+      "funding_rate": "1.04072334035175",
+      "open_interest": "2638.3429"
+    },
+    "ETHUSDT": {
+      "last_close": "1563.52",
+      "last_bar": "2026-12-19T11:45:00Z",
+      "source": "coinbase",
+      "mark_price": "1564.69493218606",
+      "funding_rate": "0.030164589098666143",
+      "open_interest": "26643.155"
+    },
+    "SOLUSDT": {
+      "last_close": "60.27",
+      "last_bar": "2026-12-19T11:45:00Z",
+      "source": "coinbase",
+      "mark_price": "60.36882156955",
+      "funding_rate": "0.00058307806512502",
+      "open_interest": "290767.98"
+    }
+  }
+}
