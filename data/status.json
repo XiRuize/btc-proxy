@@ -1,0 +1,48 @@
+{
+  "round": 7,
+  "started_at": "2026-12-26T17:00:05Z",
+  "errors": [],
+  "symbols": {
+    "BTCUSDT": {
+      "symbol": "BTCUSDT",
+      "kline_rows": 15175,
+      "kline_added": 1,
+      "kline_source": "coinbase",
+      "kline_last": "2026-12-26T16:55:00Z",
+      "snapshot_rows": 1071,
+      "snapshot_added": 1,
+      "snapshot_source": "kraken_futures",
+      "snapshot_last": "2026-12-26T17:00:00Z"
+    },
+    "ETHUSDT": {
+      "symbol": "ETHUSDT",
+      "kline_rows": 15174,
+      "kline_added": 1,
+      "kline_source": "coinbase",
+      "kline_last": "2026-12-26T16:55:00Z",
+      "snapshot_rows": 1071,
+      "snapshot_added": 1,
+      "snapshot_source": "kraken_futures",
+      "snapshot_last": "2026-12-26T17:00:00Z"
+    },
+    "SOLUSDT": {
+      "symbol": "SOLUSDT",
+      "kline_rows": 15169,
+      "kline_added": 1,
+      "kline_source": "coinbase",
+      "kline_last": "2026-12-26T16:55:00Z",
+      "snapshot_rows": 1071,
+      "snapshot_added": 1,
+      "snapshot_source": "kraken_futures",
+      "snapshot_last": "2026-12-26T17:00:00Z"
+    }
+  },
+  "finished_at": "2026-12-26T17:00:05Z",
+  "http_calls": 42,
+  "partially_failed": false,
+  "venue": {
+    "BTCUSDT": "coinbase",
+    "ETHUSDT": "coinbase",
+    "SOLUSDT": "coinbase"
+  }
+}
